@@ -1,0 +1,4 @@
+id,name,created_at
+1,Apple,2024-01-01
+1,,not_a_date
+2,Banana,2024/13/40

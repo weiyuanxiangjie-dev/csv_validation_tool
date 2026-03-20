@@ -1,0 +1,25 @@
+# CSVバリデーションルール定義
+
+# 必須列（これらの列がCSVに存在する必要があります）
+required_columns:
+  - id
+  - name
+  - price
+  - created_at
+
+# 欠損値を許可しない列
+not_null:
+  - id
+  - name
+  - price
+  - created_at
+
+# 重複を許可しない列（一意である必要がある列）
+unique_columns:
+  - id
+
+# 列のデータ型（number: 数値, date: 日付）
+column_types:
+  id: number
+  price: number
+  created_at: date
